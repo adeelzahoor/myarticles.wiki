@@ -1,5 +1,6 @@
-Content marketing is all the rage these days. Marketers are moving away from traditional methods of marketing as the world is becoming more and more digitalized. This raises a question, is producing quality content enough to garner the audience’s attention?
 ![seo rank checker](http://i66.tinypic.com/29pdgk6.png)
+
+Content marketing is all the rage these days. Marketers are moving away from traditional methods of marketing as the world is becoming more and more digitalized. This raises a question, is producing quality content enough to garner the audience’s attention?
 
 The answer is no.
 
