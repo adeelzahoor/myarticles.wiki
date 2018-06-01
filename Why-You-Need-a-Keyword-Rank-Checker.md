@@ -5,7 +5,7 @@ Content marketing is all the rage these days. Marketers are moving away from tra
 The answer is no.
 
 You must ensure that they see it in the first place. To do so, your search engine ranking should be good. SEO plays an important part in this. An integral element of SEO is keywords. Selecting the correct keywords is important to make sure your content gets a good ranking. A keyword rank checker can come in handy when choosing keywords.
-Here is why you need a keyword rank checker.
+Here is why you need a [keyword rank checker](https://seranking.com/positions-tracking-b.html?utm_expid=82299896-24.cza0-lASR62tnWBv4mjTAg.2).
 
 **Filtering Useful Keywords**
 Just because a given keyword is related to the subject being discussed doesn’t mean it is useful. Keyword ranking shows which words customers are most likely to search with respect to your topic. If you incorporate those keywords into your content, the chances of your SERP ranking increasing are high. Therefore, you must invest in a keyword rank checker to filter the popular keywords from the irrelevant ones and optimize your content accordingly.
