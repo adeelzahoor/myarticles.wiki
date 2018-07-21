@@ -1,4 +1,5 @@
 ![light for dirt bikes](http://i65.tinypic.com/25qd6xv.jpg)
+
 Owners of dirt bikes already have lights, but the question is, are the lights for dirt bikes that you currently have enough? It all depends on how well the lights fulfill their function. At the end of the day, a light should be bright enough to illuminate the path ahead of you, but there are various other features as well that must be considered.
 What to Look For in Lights for Dirt Bikes
 
