@@ -1,5 +1,5 @@
 ![](http://i66.tinypic.com/1195y6o.jpg)
-There are a lot of people that are looking forward to buy a good gaming mouse. A number of different models are available to you in the market. Many people think about the best gaming mouse considering the model but it is the type that plays a critical role. Here, we will consider different types of best gaming mice and take a detailed look at each of them.
+There are a lot of people that are looking forward to buy a good gaming mouse. A number of different models are available to you in the market. Many people think about the  considering the model but it is the type that plays a critical role. Here, we will consider different types of best gaming mice and take a detailed look at each of them.
 
 **All in one**
 The all purpose or all in one mouse is one of the most popular type of gaming mice available in the market. It comes in almost all mouse shapes and sizes. They are designed keeping in view all the purposes, from FPS to MMO to all other elements that play a role in gaming. If you are among individuals that play various games and need a mouse that can tackle with all of them then all purpose mouse should be your pick.
