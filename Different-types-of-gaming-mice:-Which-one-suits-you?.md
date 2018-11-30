@@ -1,6 +1,6 @@
 ![](http://i66.tinypic.com/1195y6o.jpg)
 
-There are a lot of people that are looking forward to buy a good gaming mouse. A number of different models are available to you in the market. Many people think about the [best gaming mice](https://www.10awesomegears.com/best-gaming-mouse/) considering the model but it is the type that plays a critical role. Here, we will consider different types of best gaming mice and take a detailed look at each of them.
+There are a lot of people that are looking forward to buy a good gaming mouse. A number of different models are available to you in the market. Many people think about the best gaming mouse considering the model but it is the type that plays a critical role. Here, we will consider different types of [best gaming mice](https://www.10awesomegears.com/best-gaming-mouse/) and take a detailed look at each of them.
 
 **All in one**
 
